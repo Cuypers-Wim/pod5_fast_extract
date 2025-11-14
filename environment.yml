@@ -1,0 +1,9 @@
+name: pod5_fast_extract
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pod5
