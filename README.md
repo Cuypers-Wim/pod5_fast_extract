@@ -37,7 +37,7 @@ python -c "import pod5, sys; print('pod5 ok, python', sys.version)"
 
 ```bash
 pod5_dir="/path/to/run_dir"
-pod5_dir="./data/"
+
 python pod5_fast_extract.py build "$pod5_dir" --out-map read_to_file.json
 ```
 
@@ -59,7 +59,7 @@ python pod5_fast_extract.py filter --map read_to_file.json --ids ids.txt --out-d
 
 ```bash
 pod5_dir="/path/to/run_dir"
-pod5_dir="./data/"
+
 
 python pod5_fast_extract.py filter "$pod5_dir" --ids ids.txt --out-dir subsets --chunk-size 4000 --dry-run
 ```
